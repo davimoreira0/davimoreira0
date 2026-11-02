@@ -8,6 +8,9 @@
   <a href="https://github.com/davimoreira0">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+  <a href="https://github.com/davimoreira0/Portifolio">
+    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="mailto:moreiradavi336@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -26,6 +29,7 @@
 
 I'm a passionate student developer focused on building efficient solutions with **Python**, exploring the depths of **Linux environments**, and constantly expanding my knowledge in **Information Security**. I thrive on automating repetitive tasks and reverse-engineering how systems and networks operate under the hood.
 
+🔗 **Portfolio:** Explore my work and projects in my [Portfolio](https://github.com/davimoreira0/Portifolio).  
 🔍 **Current Focus:** Security testing, vulnerability assessment, and advanced automation scripts.  
 ⚠️ *Note: All security-related learning and tool usage are strictly conducted in authorized and controlled environments.*
 
@@ -66,9 +70,7 @@ I'm a passionate student developer focused on building efficient solutions with 
 
 | Project | Description |
 | :--- | :--- |
-| 🛡️ **[Nina-Run](https://github.com/davimoreira0/Nina-Run)** | A Python tool specifically designed to streamline and support security-testing workflows. |
 | 🗺️ **[AutoNmap](https://github.com/davimoreira0/AutoNmap)** | An interactive, menu-driven interface that simplifies running and managing Nmap scans. |
-| 👁️ **[CameraDiscover](https://github.com/davimoreira0/CameraDiscover)** | A network utility for discovering cameras, DVRs, and NVRs locally using device-identification techniques. |
 
 <div align="right">
   <br>
@@ -76,12 +78,6 @@ I'm a passionate student developer focused on building efficient solutions with 
     <img src="https://img.shields.io/badge/Explore%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories" />
   </a>
 </div>
-
----
-
-## 🏆 Certifications & Growth
-
-All my certificates and course completions are documented in my **[My-Certificates](https://github.com/davimoreira0/My-Certificates)** repository. Continuous learning is a core part of my journey.
 
 ---
 
