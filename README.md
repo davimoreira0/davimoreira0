@@ -94,16 +94,16 @@ I'm a passionate student developer focused on building efficient solutions with 
 ## `03` // Featured Project
 
 <details open>
-<summary><b>🗺️ AutoNmap</b> — click to collapse</summary>
+<summary><b>🛡️ KoreSec</b> — click to collapse</summary>
 <br>
 
-An interactive, menu-driven interface that simplifies running and managing Nmap scans.
+A modular reconnaissance and security automation toolkit with an interactive terminal interface for authorized assessments.
 
-<a href="https://github.com/davimoreira0/AutoNmap">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=davimoreira0&repo=AutoNmap&theme=dark&hide_border=true&bg_color=0D1117&title_color=00FF88&icon_color=00FF88&text_color=E2E8F0" alt="AutoNmap repository card" width="80%" />
+<a href="https://github.com/davimoreira0/KoreSec">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=davimoreira0&repo=KoreSec&theme=dark&hide_border=true&bg_color=0D1117&title_color=00FF88&icon_color=00FF88&text_color=E2E8F0" alt="KoreSec repository card" width="80%" />
 </a>
 
-[![Open AutoNmap](https://img.shields.io/badge/OPEN_PROJECT-0b0f0c?style=for-the-badge&logo=github&logoColor=00ff88)](https://github.com/davimoreira0/AutoNmap)
+[![Open KoreSec](https://img.shields.io/badge/OPEN_PROJECT-0b0f0c?style=for-the-badge&logo=github&logoColor=00ff88)](https://github.com/davimoreira0/KoreSec)
 
 </details>
 
